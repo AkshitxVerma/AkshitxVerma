@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Florivest: a line chart draws itself">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#17203a}
+.soft{fill:#4d5a7c}.hot{fill:#c2411c}.ok{fill:#1b6f8d}
+.title{font-size:38px;font-weight:700;letter-spacing:-.8px}.sub{font-size:23px}
+.b{transform-box:fill-box}
+@media (prefers-reduced-motion:no-preference){@keyframes draw{0%{stroke-dashoffset:460}45%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-460}}#l{stroke-dasharray:460;animation:draw 8s infinite ease-in-out}@keyframes pop{0%,43%{opacity:0;transform:scale(.3)}48%,88%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}#p{transform-origin:center;animation:pop 8s infinite}}
+</style>
+<rect width="840" height="220" rx="18" fill="#eaeef8"/>
+<text class="title" x="40" y="96">Florivest</text><text class="sub soft" x="41" y="138">A live finance website</text><path d="M480 50H790" stroke="#c3cce3" stroke-width="2"/><path d="M480 90H790" stroke="#c3cce3" stroke-width="2"/><path d="M480 130H790" stroke="#c3cce3" stroke-width="2"/><path d="M480 170H790" stroke="#c3cce3" stroke-width="2"/><path id="l" d="M480 128L520 104L552 122L590 78L628 112L664 88L700 118L738 72L790 92" fill="none" stroke="#1b6f8d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle id="p" class="b ok" cx="790" cy="92" r="11"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Driver Drowsiness Detection: an eye blinks safely, then stays closed and an alarm says wake up">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#17203a}
+.soft{fill:#4d5a7c}.hot{fill:#c2411c}.ok{fill:#1b6f8d}
+.title{font-size:38px;font-weight:700;letter-spacing:-.8px}.sub{font-size:23px}
+.b{transform-box:fill-box}
+@media (prefers-reduced-motion:no-preference){@keyframes lid{0%,12%{transform:scaleY(1);opacity:1}14%{transform:scaleY(.1);opacity:1}17%,40%{transform:scaleY(1);opacity:1}45%{transform:scaleY(.1);opacity:1}46%,78%{transform:scaleY(.1);opacity:0}79%{transform:scaleY(.1);opacity:1}84%,100%{transform:scaleY(1);opacity:1}}@keyframes shut{0%,45%{opacity:0}46%,78%{opacity:1}79%,100%{opacity:0}}#shut{animation:shut 9s infinite}#eye{transform-origin:center;animation:lid 9s infinite ease-in-out}@keyframes wake{0%,55%{opacity:0}57%,78%{opacity:1}82%,100%{opacity:0}}#wake{animation:wake 9s infinite}@keyframes ring{0%,55%{transform:scale(.8);opacity:0}57%{opacity:.9}66%{transform:scale(1.18);opacity:0}67%{transform:scale(.8);opacity:.9}77%{transform:scale(1.18);opacity:0}100%{opacity:0}}#ring{transform-origin:center;animation:ring 9s infinite ease-out}}
+</style>
+<rect width="840" height="220" rx="18" fill="#eaeef8"/>
+<text class="title" x="40" y="96">Drowsiness Detection</text><text class="sub soft" x="41" y="138">Closed eyes sound an alarm</text><ellipse id="ring" class="b" cx="560" cy="110" rx="96" ry="74" fill="none" stroke="#c2411c" stroke-width="5" opacity="0"/><g id="eye" class="b"><path d="M480 110Q560 34 640 110Q560 186 480 110Z" fill="#eaeef8" stroke="#17203a" stroke-width="5" stroke-linejoin="round"/><circle cx="560" cy="110" r="28" class="ok"/><circle cx="560" cy="110" r="12" fill="#eaeef8"/></g><path id="shut" d="M480 104Q560 148 640 104M508 124l-10 16M544 135l-4 18M580 135l4 18M612 124l10 16" fill="none" stroke="#17203a" stroke-width="5" stroke-linecap="round" opacity="0"/><text id="wake" class="hot" x="678" y="119" style="font-size:27px;font-weight:750">Wake up</text>
+</svg>

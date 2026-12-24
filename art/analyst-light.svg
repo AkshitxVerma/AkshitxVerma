@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="AI Document Analyst: agents find sources, draft, check and then reply">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#17203a}
+.soft{fill:#4d5a7c}.hot{fill:#c2411c}.ok{fill:#1b6f8d}
+.title{font-size:38px;font-weight:700;letter-spacing:-.8px}.sub{font-size:23px}
+.b{transform-box:fill-box}
+@media (prefers-reduced-motion:no-preference){@keyframes go{0%,8%{transform:translateX(0)}22%,32%{transform:translateX(95px)}46%,56%{transform:translateX(190px)}70%,92%{transform:translateX(285px);opacity:1}97%{transform:translateX(285px);opacity:0}98%{transform:translateX(0);opacity:0}100%{opacity:1}}#dot{animation:go 7s infinite ease-in-out}@keyframes tick{0%,68%{opacity:0}74%,92%{opacity:1}98%,100%{opacity:0}}#tick{animation:tick 7s infinite}}
+</style>
+<rect width="840" height="220" rx="18" fill="#eaeef8"/>
+<text class="title" x="40" y="96">AI Document Analyst</text><text class="sub soft" x="41" y="138">Agents that check their work</text><path d="M490 100H775" stroke="#c3cce3" stroke-width="4"/><circle cx="490" cy="100" r="25" fill="#eaeef8" stroke="#c3cce3" stroke-width="4"/><text x="490" y="160" text-anchor="middle" style="font-size:21px">Find</text><circle cx="585" cy="100" r="25" fill="#eaeef8" stroke="#c3cce3" stroke-width="4"/><text x="585" y="160" text-anchor="middle" style="font-size:21px">Draft</text><circle cx="680" cy="100" r="25" fill="#eaeef8" stroke="#c3cce3" stroke-width="4"/><text x="680" y="160" text-anchor="middle" style="font-size:21px">Check</text><circle cx="775" cy="100" r="25" fill="#eaeef8" stroke="#c3cce3" stroke-width="4"/><text x="775" y="160" text-anchor="middle" style="font-size:21px">Reply</text><circle id="dot" cx="490" cy="100" r="17" class="ok"/><path id="tick" d="M768 100l5 6 10-12" fill="none" stroke="#eaeef8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="AI Attack Detector: catches 94 percent of attacks, a keyword list catches 58 percent">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#eef1fa}
+.soft{fill:#a9b4d0}.hot{fill:#ff8a6b}.ok{fill:#74c7dc}
+.title{font-size:38px;font-weight:700;letter-spacing:-.8px}.sub{font-size:23px}
+.b{transform-box:fill-box}
+@media (prefers-reduced-motion:no-preference){@keyframes grow{0%{transform:scaleX(0)}22%,92%{transform:scaleX(1)}100%{transform:scaleX(0)}}.bar{transform-origin:left;animation:grow 8s infinite cubic-bezier(.2,.7,.2,1)}.late{animation-delay:.35s;animation-fill-mode:backwards}}
+</style>
+<rect width="840" height="220" rx="18" fill="#151d35"/>
+<text class="title" x="40" y="96">AI Attack Detector</text><text class="sub soft" x="41" y="138">Attacks caught in testing</text><text x="470" y="64" style="font-size:20px">This model</text><rect x="470" y="78" width="260" height="16" rx="8" fill="#33406a"/><rect class="b bar ok" x="470" y="78" width="244" height="16" rx="8"/><text x="744" y="94" style="font-size:24px;font-weight:700">94%</text><text x="470" y="138" style="font-size:20px">Keyword list</text><rect x="470" y="152" width="260" height="16" rx="8" fill="#33406a"/><rect class="b bar soft late" x="470" y="152" width="151" height="16" rx="8"/><text x="744" y="168" style="font-size:24px;font-weight:700">58%</text>
+</svg>

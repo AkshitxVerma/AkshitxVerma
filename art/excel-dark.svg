@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" role="img" aria-label="Excel Process Automation: messy spreadsheet values turn into clean ones">
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#eef1fa}
+.soft{fill:#a9b4d0}.hot{fill:#ff8a6b}.ok{fill:#74c7dc}
+.title{font-size:38px;font-weight:700;letter-spacing:-.8px}.sub{font-size:23px}
+.b{transform-box:fill-box}
+@media (prefers-reduced-motion:no-preference){@keyframes old{0%,20%{opacity:1;transform:none}30%,90%{opacity:0;transform:translateY(-14px)}91%{opacity:0;transform:none}100%{opacity:1}}@keyframes new{0%,24%{opacity:0;transform:translateY(14px)}34%,88%{opacity:1;transform:none}94%,100%{opacity:0;transform:none}}.old{animation:old 8s infinite backwards}.new{animation:new 8s infinite backwards}}
+</style>
+<rect width="840" height="220" rx="18" fill="#151d35"/>
+<text class="title" x="40" y="96">Excel Automation</text><text class="sub soft" x="41" y="138">Messy data in, clean reports out</text><rect x="500" y="34" width="270" height="46" rx="6" fill="none" stroke="#33406a" stroke-width="3"/><text class="old hot" opacity="0" x="518" y="65" style="animation-delay:0.0s;font-size:23px">nOrTH</text><text class="new" x="518" y="65" style="animation-delay:0.0s;font-size:23px;font-weight:600">North</text><rect x="500" y="86" width="270" height="46" rx="6" fill="none" stroke="#33406a" stroke-width="3"/><text class="old hot" opacity="0" x="518" y="117" style="animation-delay:0.5s;font-size:23px">$1,299.00</text><text class="new" x="518" y="117" style="animation-delay:0.5s;font-size:23px;font-weight:600">1299.00</text><rect x="500" y="138" width="270" height="46" rx="6" fill="none" stroke="#33406a" stroke-width="3"/><text class="old hot" opacity="0" x="518" y="169" style="animation-delay:1.0s;font-size:23px">Mar 14, 2025</text><text class="new" x="518" y="169" style="animation-delay:1.0s;font-size:23px;font-weight:600">2025-03-14</text>
+</svg>
