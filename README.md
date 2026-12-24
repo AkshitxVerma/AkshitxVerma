@@ -16,7 +16,7 @@ akshit = {
     "degree":   "B.Tech CSE, AI & Machine Learning",
     "before":   "AI Intern, Bharat Electronics Limited",
     "building": "Florivest, a finance business",
-    "brain":    ["Machine learning", "AI security", "Pentesting"],
+    "brain":    ["ML", "AI security", "Pentesting"],
     "open_to":  ["Delhi", "Gurugram", "Remote"],
 }
 ```
